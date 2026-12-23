@@ -5,14 +5,8 @@
   </picture>
 </p>
 
-We design, build and run multiplayer games on Roblox. The studio is led by Jkobian.
+OvBD Studios develops and operates multiplayer games on Roblox, from first concept through live updates.
 
-### What we do
+**Built with** Luau, Roblox Studio, Rojo, Blender and Figma
 
-| Work | Tools |
-| :-- | :-- |
-| Gameplay, multiplayer and save systems | Luau, Roblox Studio, Rojo |
-| 3D models, rigs, animation and effects | Blender |
-| HUDs, menus and shops | Figma |
-
-Find the studio on Roblox: [OvBD Studios community](https://www.roblox.com/communities/263839707/OvBD-Studios)
+[OvBD Studios on Roblox](https://www.roblox.com/communities/263839707/OvBD-Studios)
