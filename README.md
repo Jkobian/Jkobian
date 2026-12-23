@@ -5,8 +5,8 @@
   </picture>
 </p>
 
-OvBD Studios develops and operates multiplayer games on Roblox, from first concept through live updates.
+## Original multiplayer games for Roblox
 
-**Built with** Luau, Roblox Studio, Rojo, Blender and Figma
+OvBD Studios is an independent developer and publisher. The studio creates online games for friends to play together and keeps expanding them after release.
 
-[OvBD Studios on Roblox](https://www.roblox.com/communities/263839707/OvBD-Studios)
+[Games by OvBD Studios on Roblox](https://www.roblox.com/communities/263839707/OvBD-Studios)
